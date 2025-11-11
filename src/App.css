@@ -1,38 +1,52 @@
-.App {
-  text-align: center;
+.card {
+  background-color: #111827;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 15px 30px rgba(17, 24, 39, 0.35);
+  border: 1px solid #1f2937;
+  color: #f9fafb;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.section {
+  margin: 20px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.btn {
+  background-color: #22c55e;
+  color: #0b1b0f;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 5px;
+  transition: background-color 0.3s;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.btn:hover {
+  background-color: #16a34a;
 }
 
-.App-link {
-  color: #61dafb;
+.btn:active {
+  background-color: #15803d;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-secondary {
+  background-color: #3b82f6;
+  color: #f8fafc;
+}
+
+.btn-secondary:hover {
+  background-color: #2563eb;
+}
+
+.btn-secondary:active {
+  background-color: #1d4ed8;
 }
