@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/plantmonitor/static/css/main.2495dc7a.css",
+    "main.js": "/plantmonitor/static/js/main.2e0fcaf6.js",
+    "static/js/453.7f1cf8eb.chunk.js": "/plantmonitor/static/js/453.7f1cf8eb.chunk.js",
+    "index.html": "/plantmonitor/index.html",
+    "main.2495dc7a.css.map": "/plantmonitor/static/css/main.2495dc7a.css.map",
+    "main.2e0fcaf6.js.map": "/plantmonitor/static/js/main.2e0fcaf6.js.map",
+    "453.7f1cf8eb.chunk.js.map": "/plantmonitor/static/js/453.7f1cf8eb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2495dc7a.css",
+    "static/js/main.2e0fcaf6.js"
+  ]
+}
